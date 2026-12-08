@@ -1,0 +1,29 @@
+# 构建产物
+/build/
+/out/
+/cmake-build-*/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.VC.db
+*.VC.opendb
+
+# 在源码目录里生成的 CMake 文件
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+Testing/
+
+# 编译中间文件
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.idb
+*.res
+*.tlog
+*.recipe
+*.lastbuildstate
